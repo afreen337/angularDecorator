@@ -1,0 +1,45 @@
+<!-- <div class="row">
+    <div class="card-header">
+        <h3>{{getpost.title}}</h3>
+    </div>
+    <div class="card-body">
+        <p>
+            {{getpost.body}}
+        </p>
+    </div>
+</div> -->
+
+
+<!-- <mat-card>
+    <mat-card-title>
+        {{getpost.title}}
+    </mat-card-title>
+    <mat-card-content>
+        {{getpost.body}}
+    </mat-card-content>
+
+<mat-card-actions class="d-flex justify-content-between">
+    <button mat-raised-button color="primary">Edit</button>
+    <button mat-raised-button color="warn">Remove</button>
+</mat-card-actions> 
+</mat-card> -->
+
+
+
+
+
+<mat-card class="example-card h-100 d-flex flex-column justify-content-between">
+ <mat-card-title 
+    class="text-truncate w-100 d-block" 
+    style="min-width: 0;">
+    {{ getpost.title }}
+  </mat-card-title>
+  <mat-card-content>
+    <p>{{ getpost.body}}</p>
+  </mat-card-content>
+  <mat-card-actions class="d-flex justify-content-between">
+    <button mat-raised-button color="primary">Edit</button>
+    <button mat-raised-button color="warn">Remove</button>
+  </mat-card-actions>
+  
+</mat-card>
